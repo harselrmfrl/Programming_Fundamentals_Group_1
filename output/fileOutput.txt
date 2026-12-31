@@ -1,0 +1,32 @@
+
+========== CREATE MARKSHEET BLOCK ==========
+CREATE MARKSHEET ms_ccp6114_tc2l({
+"student_id":"str",
+"student_name":"str",
+"student_quiz1":"int",
+"student_quiz2":"int",
+"student_quiz3":"int",
+"student_quiz4":"int",
+"student_quiz5":"int",
+"student_term_test":"int",
+"student_assignment":"int",
+});
+============================================
+
+DETECTED COLUMN DATATYPES
+student_id : str
+student_name : str
+student_quiz1 : int
+student_quiz2 : int
+student_quiz3 : int
+student_quiz4 : int
+student_quiz5 : int
+student_term_test : int
+student_assignment : int
+
+Marksheet 'ms_ccp6114_tc2l' created successfully.
+student_id,student_name,student_quiz1,student_quiz2,student_quiz3,student_quiz4,student_quiz5,student_term_test,student_assignment
+id1,name1,11,12,13,14,15,1,1
+id2,name2,21,22,23,24,25,2,2
+id3,name3,31,32,33,34,35,3,3
+id4,name4,41,42,43,44,45,4,4
